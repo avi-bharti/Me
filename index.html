@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avinash Bharti | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #f8fafc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .container {
+      max-width: 600px;
+      padding: 20px;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      font-size: 1.1rem;
+      color: #cbd5e1;
+      margin-bottom: 0.6rem;
+    }
+
+    .last {
+      margin-bottom: 2rem;
+    }
+
+    .highlight {
+      color: #38bdf8;
+      position: relative;
+    }
+
+    .highlight::after {
+      content: "|";
+      margin-left: 6px;
+      animation: blink 1s infinite;
+    }
+
+    .links a {
+      text-decoration: none;
+      color: #38bdf8;
+      margin: 0 12px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .links a:hover {
+      color: #0ea5e9;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      margin-top: 3rem;
+      font-size: 0.85rem;
+      color: #64748b;
+    }
+
+    @keyframes blink {
+      0%, 50%, 100% { opacity: 1; }
+      25%, 75% { opacity: 0; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Hi, I'm <span class="highlight">Avinash Bharti</span></h1>
+    
+    <p>
+      Coder. Thinker. Running on caffeine.
+    </p>  
+    
+    <p class="last"> 
+      Building things on the internet. Portfolio coming soon.
+    </p>
+
+    <div class="links">
+      <a href="https://github.com/avi-bharti" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/in/avinash-bharti" target="_blank">LinkedIn</a>
+      <a href="mailto:avinashbharti867@gmail.com">Email</a>
+    </div>
+
+    <footer>
+      © 2026 Avinash Bharti
+    </footer>
+  </div>
+
+</body>
+</html>
